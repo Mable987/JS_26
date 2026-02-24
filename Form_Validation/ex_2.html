@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <form action="" onsubmit="return namevalidation()" method="post">
+            <input type="text" placeholder="Enter your name" id="name" name="name"> <br>
+            <span id="nameError" style="color: red; font-weight: bold;"></span><br><br>
+            <input type="text" placeholder="Enter your place" id="place" name="place"><br><br>
+            <button type="submit">Submit</button>
+        </form>
+    
+    </div>
+    <style>
+        .container{
+            width: 400px;
+            height: 400px;
+            background-color: lightblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: auto;
+        }
+    </style>
+
+    <script>
+        function namevalidation(){
+            let name = document.getElementById("name").value;
+            document.getElementById("nameError").innerText = "";
+            if (name ===""){
+                document.getElementById("nameError").innerHTML = "Name is required";
+                return false;
+
+        }
+        alert("Form submitted successfully");
+        return true;
+    }
+    </script>
+</body>
+</html>

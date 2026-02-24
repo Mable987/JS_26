@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        x = parseInt(prompt("Enter a value"));
+        let original = x;
+        let reversed = 0;
+
+        for (; x > 0; x = Math.floor(x / 10)) {
+        let digit = x % 10;
+        reversed = reversed * 10 + digit;
+}
+
+        if (original === reversed) {
+        console.log("Palindrome number");
+}       
+        else {
+        console.log("Not a palindrome");
+}
+
+    </script>
+</body>
+</html>

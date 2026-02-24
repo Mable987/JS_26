@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+    <script>
+        const student ={
+            name: "John",
+            age: 20,
+            place:"kochi",
+            course:"MCA",
+            mobile: 9123456789
+
+        }
+        document.getElementById("result").innerHTML= "Student Name: " + "<br>"+ "Name:"+ student.name + "<br>" +
+        "Age:" + student.age + "<br>" +
+        "Place:"+ student.place + "<br>"+
+        "Course:"+ student.course + "<br>"+
+        "Mobile:"+ student.mobile + "<br>";
+        document.getElementById("result").innerHTMLv = student["name"] + "<br>" +
+        student["age"] + "<br>" +
+        student["place"] + "<br>" +
+        student["course"] + "<br>" +
+        student["mobile"] + "<br>";
+    </script>
+</body>
+</html>

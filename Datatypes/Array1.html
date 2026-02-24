@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="demo"></h1>
+    <h1 id="result"></h1>
+    <script>
+        const array1 = ["python", "js", "java", "css", "html"]
+        console.log(array1);
+        document.getElementById("demo").innerHTML =array1 + "<br>" +
+        array1[0] + "<br>" +
+        array1[1] + "<br>" +
+        "number of elements:" + array1.length + "<br>" ;
+        console.log(array1.sort());
+
+        document.getElementById("result").innerHTML = array1.join(" - ") ;
+        array1.push("django");
+        console.log(array1);
+
+        array1.pop();
+        console.log(array1);
+
+        delete array1[1];
+        console.log(array1);
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="demo"></h1>
+    <script>
+        function maths(){
+            let num1 = parseFloat(prompt("Enter the first number:"));
+            let num2 = parseFloat(prompt("Enter the second number:"));
+            let sum = num1 + num2;
+            let difference = num1 - num2;   
+            let product = num1 * num2;
+            let division = num1 / num2;
+            choice = prompt("Choose an operation: A for addition, B for subtraction, C for multiplication, D for division").toUpperCase();
+            if (choice == "A"){
+                 
+                console.log(" sum = ", sum);
+            }
+            else if (choice == "B"){
+                
+                console.log(" difference = ", difference);
+            }
+            else if (choice == "C"){
+                
+                console.log(" product = " , product);
+            }
+            else if (choice == "D"){
+                
+                console.log(" division = " , division);
+            }
+                else {
+                    console.log("Invalid choice. Please select A, B, C, or D.");
+                }
+        }
+        document.getElementById("demo").innerHTML = "Maths Functions";
+        maths();
+
+
+        
+    </script>
+</body>
+</html>

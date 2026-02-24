@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function calculator(operation) {
+    return function(a, b) {
+        if (operation === "add") return a + b;
+        if (operation === "sub") return a - b;
+    };
+}
+
+let addFunc = calculator("add");
+console.log(addFunc(10, 5));
+    </script>
+</body>
+</html>

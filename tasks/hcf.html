@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        x = parseInt(prompt("Enter the first number:"));
+        y = parseInt(prompt("Enter the second number:"));
+        function hcf(a, b) {
+            if (b == 0) {
+                return a;
+            }
+            return hcf(b, a % b);
+        }
+        result = hcf(x, y);
+        console.log("The HCF of " + x + " and " + y + " is: " + result);
+    </script>
+</body>
+</html>
