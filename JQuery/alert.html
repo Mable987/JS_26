@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <button class="btn1">Click here</button>
+        <button class="btn2">Click here</button>
+        <button class="btn3">Click here</button>
+    </div>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        $(document).ready(function () {
+            $(".btn1").click(function () {
+                Swal.fire({
+                    title: 'Welcome to jQuery',
+                    text: 'This is an alert box',
+                    icon: 'success',
+                    confirmButtonText: 'OK'
+                });
+                $(".btn2").click(function () {
+                    Swal.fire({
+                        title: "<strong>HTML <u>example</u></strong>",
+                        icon: "info",
+                        html: `
+    You can use <b>bold text</b>,
+    <a href="#" autofocus>links</a>,
+    and other HTML tags
+  `,
+                        showCloseButton: true,
+                        showCancelButton: true,
+                        focusConfirm: false,
+                        confirmButtonText: `
+    <i class="fa fa-thumbs-up"></i> Great!
+  `,
+                        confirmButtonAriaLabel: "Thumbs up, great!",
+                        cancelButtonText: `
+    <i class="fa fa-thumbs-down"></i>
+  `,
+                        cancelButtonAriaLabel: "Thumbs down"
+                    });
+                    $(".btn3").click(function () {
+                        const swalWithBootstrapButtons = Swal.mixin({
+                            customClass: {
+                                confirmButton: "btn btn-success",
+                                cancelButton: "btn btn-danger"
+                            },
+                            buttonsStyling: false
+                        });
+                        swalWithBootstrapButtons.fire({
+                            title: "Are you sure?",
+                            text: "You won't be able to revert this!",
+                            icon: "warning",
+                            showCancelButton: true,
+                            confirmButtonText: "Yes, delete it!",
+                            cancelButtonText: "No, cancel!",
+                            reverseButtons: true
+                        }).then((result) => {
+                            if (result.isConfirmed) {
+                                swalWithBootstrapButtons.fire({
+                                    title: "Deleted!",
+                                    text: "Your file has been deleted.",
+                                    icon: "success"
+                                });
+                            } else if (
+                                /* Read more about handling dismissals below */
+                                result.dismiss === Swal.DismissReason.cancel
+                            ) {
+                                swalWithBootstrapButtons.fire({
+                                    title: "Cancelled",
+                                    text: "Your imaginary file is safe :)",
+                                    icon: "error"
+                                });
+                            }
+                        });
+                    });
+                })
+            })
+        })
+
+    </script>
+</body>
+
+</html>

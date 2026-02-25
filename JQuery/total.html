@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <form action="#">
+            <input type="number" placeholder="Quantity" min="1" id ="quantity">
+            <input type="text" placeholder="price" id="price" value="100">
+            <input type="text" placeholder="total price" id="total">
+        </form>
+    
+
+    </div>
+    <style>
+        .container{
+            padding: 20px;
+            text-align: center;
+            margin-left: 600px;
+        }
+        input{
+            display: block;
+            margin: 10px 0;
+            padding: 10px;
+            width: 200px;
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#quantity").change(function(){
+                x= document.getElementById("quantity").value;
+                y= document.getElementById("price").value; 
+                result = x*y;
+                document.getElementById("total").value = result; 
+            })
+        })
+    </script>
+</body>
+</html>
